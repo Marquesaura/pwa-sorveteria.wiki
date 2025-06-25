@@ -78,3 +78,21 @@
 - Inclusão de botão "Adicionar ao carrinho" com função implementada no `script.js`.
 - Implementação do botão "Mais opções" para seleção de tamanhos e sabores.
 - Retorno positivo.
+
+---
+### Adição da finalização do carrinho teste-1
+- todas funcionalidades adicionadas ao `carrinho.js` e criação de um botão para remover produto
+- retorno negativo
+ 
+---
+
+### Adição da finalização do carrinho teste-2 
+- como funções estavam duplicadas, foram retiradas e o código foi "Limpo" 
+- retorno positivo
+ 
+---
+
+### Criação de `final.html`
+- página final após adicionar o carrinho
+- utilizado `script.js`,  `style.css` e `final.html`
+- retorno positivo
