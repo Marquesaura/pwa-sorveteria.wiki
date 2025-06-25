@@ -1,4 +1,4 @@
-## pwa-cleide – Histórico de versões
+## pwa-sorveteria – Histórico de versões
 
 ### teste-1
 - Criação dos arquivos base: `index.html`, `produtos.html`, `unidades.html`, `style.css`, `script.js`, `manifest.json`, `service-worker.js`.
